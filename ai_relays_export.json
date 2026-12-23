@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T05:58:11Z",
+  "generated_at": "2026-12-23T13:44:27Z",
   "storage": "json",
   "stations": [
     {
@@ -626,12 +626,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 427,
+      "latency_ms": 342,
       "system_name": "Codex Relay",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:48Z",
+      "last_checked_at": "2026-12-23T13:44:01Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:48Z",
+      "updated_at": "2026-12-23T13:44:01Z",
       "activities": [],
       "models": [],
       "model_count": 0,
@@ -701,12 +701,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 315,
+      "latency_ms": 759,
       "system_name": "Conduit",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:42Z",
+      "last_checked_at": "2026-12-23T13:43:53Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:42Z",
+      "updated_at": "2026-12-23T13:43:54Z",
       "activities": [],
       "models": [],
       "model_count": 0,
@@ -793,12 +793,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 912,
+      "latency_ms": 821,
       "system_name": "Agent Router",
       "panel_version": "init-20261016-861e4557",
-      "last_checked_at": "2026-12-23T05:57:45Z",
+      "last_checked_at": "2026-12-23T13:43:55Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:45Z",
+      "updated_at": "2026-12-23T13:43:56Z",
       "activities": [
         {
           "id": 2,
@@ -1176,12 +1176,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 340,
+      "latency_ms": 1888,
       "system_name": "DoCode",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:43Z",
+      "last_checked_at": "2026-12-23T13:43:55Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:43Z",
+      "updated_at": "2026-12-23T13:43:55Z",
       "activities": [
         {
           "id": 10,
@@ -1468,7 +1468,7 @@
         }
       ],
       "deleted_at": null,
-      "announcements_checked_at": "2026-12-23T05:57:43Z"
+      "announcements_checked_at": "2026-12-23T13:43:55Z"
     },
     {
       "id": 7,
@@ -1543,9 +1543,9 @@
       "latency_ms": 141,
       "system_name": "JustDoWork",
       "panel_version": "v1.0.0-rc.23",
-      "last_checked_at": "2026-12-23T05:58:11Z",
+      "last_checked_at": "2026-12-23T13:44:27Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:58:11Z",
+      "updated_at": "2026-12-23T13:44:27Z",
       "activities": [
         {
           "id": 18,
@@ -1685,12 +1685,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 533,
+      "latency_ms": 783,
       "system_name": "FlushAPI",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:47Z",
+      "last_checked_at": "2026-12-23T13:44:01Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:47Z",
+      "updated_at": "2026-12-23T13:44:01Z",
       "activities": [
         {
           "id": 22,
@@ -1768,8 +1768,8 @@
           "inputPerMTok": 2.0,
           "outputPerMTok": 10.0,
           "groups": [
-            "Super",
-            "default"
+            "default",
+            "Super"
           ],
           "protocols": [
             "anthropic",
@@ -1814,8 +1814,8 @@
           "inputPerMTok": 10.0,
           "outputPerMTok": 50.0,
           "groups": [
-            "default",
-            "Super"
+            "Super",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -1903,12 +1903,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 825,
+      "latency_ms": 684,
       "system_name": "KKtoken AI",
       "panel_version": "v1.0.0-rc.25",
-      "last_checked_at": "2026-12-23T05:57:46Z",
+      "last_checked_at": "2026-12-23T13:43:58Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:46Z",
+      "updated_at": "2026-12-23T13:43:58Z",
       "activities": [
         {
           "id": 24,
@@ -2011,12 +2011,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 905,
+      "latency_ms": 767,
       "system_name": "Matrix",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:44Z",
+      "last_checked_at": "2026-12-23T13:43:54Z",
       "created_at": "2026-10-14T09:19:40Z",
-      "updated_at": "2026-12-23T05:57:44Z",
+      "updated_at": "2026-12-23T13:43:55Z",
       "activities": [
         {
           "id": 30,
@@ -2155,12 +2155,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 733,
+      "latency_ms": 908,
       "system_name": "AnyRouter",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:45Z",
+      "last_checked_at": "2026-12-23T13:43:55Z",
       "created_at": "2026-10-14T09:19:41Z",
-      "updated_at": "2026-12-23T05:57:45Z",
+      "updated_at": "2026-12-23T13:43:56Z",
       "activities": [
         {
           "id": 36,
@@ -2264,9 +2264,9 @@
       "latency_ms": 289,
       "system_name": "CheapCodex",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:47Z",
+      "last_checked_at": "2026-12-23T13:43:59Z",
       "created_at": "2026-10-14T09:19:41Z",
-      "updated_at": "2026-12-23T05:57:48Z",
+      "updated_at": "2026-12-23T13:44:00Z",
       "activities": [
         {
           "id": 38,
@@ -2397,12 +2397,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 934,
+      "latency_ms": 416,
       "system_name": "NOFX",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:48Z",
+      "last_checked_at": "2026-12-23T13:44:00Z",
       "created_at": "2026-10-14T09:19:41Z",
-      "updated_at": "2026-12-23T05:57:48Z",
+      "updated_at": "2026-12-23T13:44:00Z",
       "activities": [
         {
           "id": 43,
@@ -2516,12 +2516,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 671,
+      "latency_ms": 468,
       "system_name": "MolyEye API",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:51Z",
+      "last_checked_at": "2026-12-23T13:44:05Z",
       "created_at": "2026-10-14T09:19:42Z",
-      "updated_at": "2026-12-23T05:57:51Z",
+      "updated_at": "2026-12-23T13:44:05Z",
       "activities": [
         {
           "id": 44,
@@ -2602,8 +2602,8 @@
           ],
           "protocols": [
             "openai",
-            "anthropic",
-            "openai-response"
+            "openai-response",
+            "anthropic"
           ]
         },
         {
@@ -2749,7 +2749,7 @@
           "text": "邀请好友，得好友充值的 10%：邀请好友注册，好友以后每次充值，你得到账金额的 10% 作为站内余额；每周一统一发放，开时长卡不计入。邀请链接在顶栏「邀请好友」或钱包页复制。"
         }
       ],
-      "announcements_checked_at": "2026-12-23T05:57:51Z"
+      "announcements_checked_at": "2026-12-23T13:44:05Z"
     },
     {
       "id": 19,
@@ -2807,12 +2807,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 848,
+      "latency_ms": 565,
       "system_name": "",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:52Z",
+      "last_checked_at": "2026-12-23T13:44:05Z",
       "created_at": "2026-10-14T09:19:42Z",
-      "updated_at": "2026-12-23T05:57:52Z",
+      "updated_at": "2026-12-23T13:44:06Z",
       "activities": [
         {
           "id": 45,
@@ -2888,12 +2888,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 274,
+      "latency_ms": 430,
       "system_name": "",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:51Z",
+      "last_checked_at": "2026-12-23T13:44:05Z",
       "created_at": "2026-10-14T09:19:42Z",
-      "updated_at": "2026-12-23T05:57:51Z",
+      "updated_at": "2026-12-23T13:44:05Z",
       "activities": [
         {
           "id": 46,
@@ -2970,12 +2970,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 859,
+      "latency_ms": 994,
       "system_name": "",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:52Z",
+      "last_checked_at": "2026-12-23T13:44:08Z",
       "created_at": "2026-10-14T09:19:42Z",
-      "updated_at": "2026-12-23T05:57:53Z",
+      "updated_at": "2026-12-23T13:44:08Z",
       "activities": [
         {
           "id": 47,
@@ -3053,12 +3053,12 @@
       "online_status": false,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 216,
+      "latency_ms": 328,
       "system_name": "",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:53Z",
+      "last_checked_at": "2026-12-23T13:44:08Z",
       "created_at": "2026-10-14T09:19:42Z",
-      "updated_at": "2026-12-23T05:57:53Z",
+      "updated_at": "2026-12-23T13:44:08Z",
       "activities": [
         {
           "id": 48,
@@ -3135,12 +3135,12 @@
       "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 210,
+      "latency_ms": 338,
       "system_name": "",
       "panel_version": "",
-      "last_checked_at": "2026-12-23T05:57:50Z",
+      "last_checked_at": "2026-12-23T13:44:03Z",
       "created_at": "2026-10-14T09:19:42Z",
-      "updated_at": "2026-12-23T05:57:50Z",
+      "updated_at": "2026-12-23T13:44:04Z",
       "activities": [
         {
           "id": 49,
@@ -3219,15 +3219,15 @@
         "指定邀请链接已替换；未实测到账。"
       ],
       "source_channel": "github:issues",
-      "online_status": false,
+      "online_status": true,
       "is_archived": false,
       "archived_reason": "",
-      "latency_ms": 1840,
+      "latency_ms": 1767,
       "system_name": "新疆幻城网安科技公益大模型安全网关",
       "panel_version": "v1.0.0-rc.51-hc9",
-      "last_checked_at": "2026-12-23T05:58:08Z",
+      "last_checked_at": "2026-12-23T13:44:13Z",
       "created_at": "2026-10-14T09:19:43Z",
-      "updated_at": "2026-12-23T05:58:08Z",
+      "updated_at": "2026-12-23T13:44:13Z",
       "activities": [
         {
           "id": 50,
@@ -3599,7 +3599,7 @@
         }
       ],
       "deleted_at": null,
-      "announcements_checked_at": ""
+      "announcements_checked_at": "2026-12-23T13:44:13Z"
     },
     {
       "id": 25,
@@ -3688,9 +3688,9 @@
       "turnstile_check": false,
       "evidence_checked_at": "2026-10-15T07:19:24Z",
       "online_status": true,
-      "last_checked_at": "2026-12-23T05:57:50Z",
+      "last_checked_at": "2026-12-23T13:44:03Z",
       "is_archived": false,
-      "updated_at": "2026-12-23T05:57:50Z",
+      "updated_at": "2026-12-23T13:44:03Z",
       "public_status_evidence": {
         "register_enabled": true,
         "password_register_enabled": true,
@@ -3723,7 +3723,7 @@
         }
       ],
       "activities_summary": "[2026-08-24] 关于退款政策说明： 即享永久开放无理由退款服务，如为平台兑换码充值退款将会扣除支付通道手续费3%（私下充值的额度不计算退款手续费） 已消费额度由即享承担不会计算手续费 计算公式：兑换码充值剩余额度-兑换码充值剩余额度x3…；[2026-06-24] 每日限量免费分组，如需使用请将分组切换到free 不定时上新，包含glm，DeepSeek，claude，gemini等等",
-      "latency_ms": 471,
+      "latency_ms": 513,
       "system_name": "即享AI",
       "panel_version": "v66-format-fallback-uat",
       "checkin_enabled": false,
@@ -3741,7 +3741,7 @@
       "my_api_key": "",
       "subtitle": "",
       "model_count": 0,
-      "announcements_checked_at": "2026-12-23T05:57:50Z"
+      "announcements_checked_at": "2026-12-23T13:44:03Z"
     },
     {
       "id": 26,
@@ -3782,9 +3782,9 @@
       "turnstile_check": false,
       "evidence_checked_at": "2026-10-15T07:19:24Z",
       "online_status": true,
-      "last_checked_at": "2026-12-23T05:57:45Z",
+      "last_checked_at": "2026-12-23T13:43:57Z",
       "is_archived": false,
-      "updated_at": "2026-12-23T05:57:45Z",
+      "updated_at": "2026-12-23T13:43:57Z",
       "public_status_evidence": {
         "register_enabled": true,
         "password_register_enabled": true,
@@ -3819,7 +3819,7 @@
         }
       ],
       "activities_summary": "[实时生效] QQ 邮箱快速注册即送 150 站内额度；通过专属链接 (aff=Ajvn) 注册，邀请人与被邀请人双方各加赠 50 点；[每日福利] 面板已开启每日签到领点数功能（checkin_enabled=true），支持 CC Switch / Cherry Studio 一键导入",
-      "latency_ms": 414,
+      "latency_ms": 315,
       "system_name": "芙卡卡の小食堂",
       "checkin_enabled": true,
       "price_rate": 7.3,
@@ -3876,9 +3876,9 @@
       "turnstile_check": true,
       "evidence_checked_at": "2026-10-15T07:19:24Z",
       "online_status": true,
-      "last_checked_at": "2026-12-23T05:57:43Z",
+      "last_checked_at": "2026-12-23T13:43:53Z",
       "is_archived": false,
-      "updated_at": "2026-12-23T05:57:43Z",
+      "updated_at": "2026-12-23T13:43:54Z",
       "public_status_evidence": {
         "register_enabled": true,
         "password_register_enabled": true,
@@ -3913,7 +3913,7 @@
       "activities_summary": "[实时通知] 站内通知：邀请福利升级，QQ 邮箱注册立得 100~200 额度，邀请好友双方各得 100 额度；[实时通知] 已上线实时模型状态监控（look.api520.pro），可一键查看当前高可用低延迟模型",
       "my_invite_code": "jCOA",
       "my_invite_url": "https://api520.pro/register?aff=jCOA",
-      "latency_ms": 533,
+      "latency_ms": 312,
       "system_name": "熊猫API",
       "panel_version": "v1.0.0-rc.21-5555-gd455867c9-dirty",
       "checkin_enabled": false,
@@ -4069,9 +4069,9 @@
       "turnstile_check": true,
       "evidence_checked_at": "2026-10-15T07:19:24Z",
       "online_status": true,
-      "last_checked_at": "2026-12-23T05:57:47Z",
+      "last_checked_at": "2026-12-23T13:43:59Z",
       "is_archived": false,
-      "updated_at": "2026-12-23T05:57:47Z",
+      "updated_at": "2026-12-23T13:43:59Z",
       "public_status_evidence": {
         "register_enabled": true,
         "password_register_enabled": true,
@@ -4104,9 +4104,9 @@
         }
       ],
       "activities_summary": "[2026-08-18] 8.18晚8点开七夕充值活动！活动比例如下。 10￥ 1700额度 30￥ 6000额度 50￥ 11000额度 100￥ 26000额度 闲鱼支持微信支付啦！！可以在微信小程序里使用闲鱼了！；[2026-08-13] 目前签到只针对付费用户开放，且需要调用超过5次，消耗超过10，经营不易，请谅解 | 最新公告：ver渠道gemini-4 价格上调到1.8倍 | 最新公告：本站从各个角度深思熟虑之后决定在2027.1.21-2027.2.21寒假这一个月期间临时关闭注册，2027.2.22开放注册，已注册账号不受任何影响，常规服务依旧保持❤ | 最新公告：本站功能增加了key的每分钟调用次数限制，每分钟调用超过3次就会自动禁用这个key，禁用的key可以手动启用，限制次数可以自己修改，可点击密钥编辑按钮进行修改，一般酒馆自用正常用1",
-      "latency_ms": 925,
+      "latency_ms": 894,
       "system_name": "猴山 Api",
-      "panel_version": "main-20261216-d3bbcae",
+      "panel_version": "main-20261223-5bbfa37",
       "checkin_enabled": true,
       "price_rate": 7.3,
       "stripe_unit_price": 8.0,
@@ -4122,7 +4122,7 @@
       "my_api_key": "",
       "subtitle": "",
       "model_count": 0,
-      "announcements_checked_at": "2026-12-23T05:57:47Z"
+      "announcements_checked_at": "2026-12-23T13:43:59Z"
     },
     {
       "id": 29,
@@ -4372,9 +4372,9 @@
       "turnstile_check": false,
       "evidence_checked_at": "2026-10-15T07:19:24Z",
       "online_status": true,
-      "last_checked_at": "2026-12-23T05:57:54Z",
+      "last_checked_at": "2026-12-23T13:44:06Z",
       "is_archived": false,
-      "updated_at": "2026-12-23T05:57:54Z",
+      "updated_at": "2026-12-23T13:44:07Z",
       "public_status_evidence": {
         "register_enabled": true,
         "password_register_enabled": true,
@@ -4419,13 +4419,13 @@
       "recharge_ratio": "price=1.0（¥1 ≈ $1，Stripe通道 ¥8）",
       "subtitle": "",
       "model_count": 0,
-      "latency_ms": 962,
+      "latency_ms": 410,
       "system_name": "玖时API",
       "checkin_enabled": true,
       "price_rate": 1.0,
       "stripe_unit_price": 8.0,
       "quota_per_unit": 500000.0,
-      "announcements_checked_at": "2026-12-23T05:57:54Z"
+      "announcements_checked_at": "2026-12-23T13:44:06Z"
     },
     {
       "id": 30,
@@ -4675,9 +4675,9 @@
       "turnstile_check": false,
       "evidence_checked_at": "2026-10-15T07:19:24Z",
       "online_status": true,
-      "last_checked_at": "2026-12-23T05:57:49Z",
+      "last_checked_at": "2026-12-23T13:44:01Z",
       "is_archived": false,
-      "updated_at": "2026-12-23T05:57:49Z",
+      "updated_at": "2026-12-23T13:44:02Z",
       "public_status_evidence": {
         "register_enabled": true,
         "password_register_enabled": true,
@@ -4722,13 +4722,13 @@
       "recharge_ratio": "price=0.1（1元 = 10 站内刀，Stripe单价 ¥8）",
       "subtitle": "",
       "model_count": 0,
-      "latency_ms": 130,
+      "latency_ms": 394,
       "system_name": "转转AI",
       "checkin_enabled": false,
       "price_rate": 0.1,
       "stripe_unit_price": 8.0,
       "quota_per_unit": 500000.0,
-      "announcements_checked_at": "2026-12-23T05:57:49Z"
+      "announcements_checked_at": "2026-12-23T13:44:01Z"
     }
   ],
   "crawl_logs": [
@@ -118351,6 +118351,630 @@
       "raw_excerpt": "",
       "station_id": 7,
       "checked_at": "2026-12-23T05:58:11Z"
+    },
+    {
+      "id": 8741,
+      "channel": "probe_register",
+      "target_url": "https://docode.cc/register?aff=zIA2",
+      "http_status": 200,
+      "latency_ms": 359,
+      "is_success": true,
+      "final_redirect_url": "https://docode.cc/register?aff=zIA2",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/logo.png\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, viewport-fit=cover\"\n    />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <meta\n      name=\"descr",
+      "station_id": 6,
+      "checked_at": "2026-12-23T13:43:52Z"
+    },
+    {
+      "id": 8742,
+      "channel": "probe_register",
+      "target_url": "https://t.me/conduitoff_bot?start=ref_8111640723",
+      "http_status": 200,
+      "latency_ms": 653,
+      "is_success": true,
+      "final_redirect_url": "https://t.me/conduitoff_bot?start=ref_8111640723",
+      "error_message": "",
+      "raw_excerpt": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Telegram: Launch @conduitoff_bot</title>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <script>location.hash=''</script>\n    <script>try{if(window.parent!=null&&window!=window.parent){window.parent",
+      "station_id": 4,
+      "checked_at": "2026-12-23T13:43:52Z"
+    },
+    {
+      "id": 8743,
+      "channel": "probe_register",
+      "target_url": "https://api520.pro/register?aff=jCOA",
+      "http_status": 200,
+      "latency_ms": 794,
+      "is_success": true,
+      "final_redirect_url": "https://api520.pro/register?aff=jCOA",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"google\" content=\"notranslate\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <meta\n    ",
+      "station_id": 27,
+      "checked_at": "2026-12-23T13:43:52Z"
+    },
+    {
+      "id": 8744,
+      "channel": "probe_register",
+      "target_url": "https://agentrouter.org/register?aff=szt3",
+      "http_status": 200,
+      "latency_ms": 814,
+      "is_success": true,
+      "final_redirect_url": "https://agentrouter.org/register?aff=szt3",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<meta charset=\"UTF-8\">\n<meta name=\"aliyun_waf_aa\" content=\"ff926c7f07e45e2e487a29a6197d3460\">\n<meta name=\"aliyun_waf_bb\" content=\"eade71455e2ad9c6d08b82bc7d98df8c\">\n<title></title>\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<script>\n/* v2.0.1 */!function(){va",
+      "station_id": 5,
+      "checked_at": "2026-12-23T13:43:53Z"
+    },
+    {
+      "id": 8745,
+      "channel": "probe_register",
+      "target_url": "https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_",
+      "http_status": 200,
+      "latency_ms": 819,
+      "is_success": true,
+      "final_redirect_url": "https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_",
+      "error_message": "",
+      "raw_excerpt": "<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"color-scheme\" content=\"light dark\"/><title>Matrix · 一站式开源应用即时体验平台</title><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" ",
+      "station_id": 12,
+      "checked_at": "2026-12-23T13:43:53Z"
+    },
+    {
+      "id": 8746,
+      "channel": "probe_status_api",
+      "target_url": "https://api520.pro/api/status",
+      "http_status": 200,
+      "latency_ms": 312,
+      "is_success": true,
+      "final_redirect_url": "https://api520.pro/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":false},\\\"rankings\\\":{\\\"enabled\\\":false,\\\"requireAuth\\\":false},\\\"monitor\\\":true,\\\"docs\\\":true,\\\"about\\\":true}\",\"SidebarModulesAdmin\":\"{\\\"chat\\\":{\\\"enabled\\\":true,\\\"playground\\\":true,\\\"chat\\\":tru",
+      "station_id": 27,
+      "checked_at": "2026-12-23T13:43:53Z"
+    },
+    {
+      "id": 8747,
+      "channel": "probe_status_api",
+      "target_url": "https://t.me/conduitoff_bot",
+      "http_status": 200,
+      "latency_ms": 759,
+      "is_success": true,
+      "final_redirect_url": "https://t.me/conduitoff_bot",
+      "error_message": "",
+      "raw_excerpt": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Telegram: Launch @conduitoff_bot</title>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <script>location.hash=''</script>\n    <script>try{if(window.parent!=null&&window!=window.parent){window.parent",
+      "station_id": 4,
+      "checked_at": "2026-12-23T13:43:53Z"
+    },
+    {
+      "id": 8748,
+      "channel": "probe_register",
+      "target_url": "https://anyrouter.top/register?aff=Z24N",
+      "http_status": 200,
+      "latency_ms": 1625,
+      "is_success": true,
+      "final_redirect_url": "https://anyrouter.top/register?aff=Z24N",
+      "error_message": "",
+      "raw_excerpt": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003��(�ͱ�)N.�,(�+K,RH,J7�U7wt1t�036��47t357�4tq3pv25vu42�tr�p24�4qQ��H+�K.����H�I֬\u0006\u0019�n�h���b���i]�������\u0018\u001d�Y]RT\t�O��-H,*N��+�p�0�044���7�0��@\u00137\u0004�\u001bij�jHK\u0002�\u001b��7H\u0005����74�\u0018d���fP\nX�\u0019�\u0006#��9�\rF\u0010q\u000bMm4�B�-х!�'�\u001bc�\f6>\t�\u0018\u0013�x�uf�F���m�fRQjb�ujNq�BJ�zAiq�z�FJ�zqFfZ�z����umrbIr�F�f5N\u0015��\u001a�\u0006�:\u0006\u0015�f\u0006Ii�:��X�D",
+      "station_id": 15,
+      "checked_at": "2026-12-23T13:43:53Z"
+    },
+    {
+      "id": 8749,
+      "channel": "probe_status_api",
+      "target_url": "https://agentrouter.org/api/status",
+      "http_status": 200,
+      "latency_ms": 821,
+      "is_success": true,
+      "final_redirect_url": "https://agentrouter.org/api/status",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<meta charset=\"UTF-8\">\n<meta name=\"aliyun_waf_aa\" content=\"ff926c7f07e45e2e487a29a6197d3460\">\n<meta name=\"aliyun_waf_bb\" content=\"eade71455e2ad9c6d08b82bc7d98df8c\">\n<title></title>\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<script>\n/* v2.0.1 */!function(){va",
+      "station_id": 5,
+      "checked_at": "2026-12-23T13:43:54Z"
+    },
+    {
+      "id": 8750,
+      "channel": "probe_status_api",
+      "target_url": "https://matrix.mzsjai.com/api/health",
+      "http_status": 200,
+      "latency_ms": 767,
+      "is_success": true,
+      "final_redirect_url": "https://matrix.mzsjai.com/api/health",
+      "error_message": "",
+      "raw_excerpt": "{\"status\":\"ok\",\"timestamp\":\"2026-12-23T13:43:54.056Z\"}",
+      "station_id": 12,
+      "checked_at": "2026-12-23T13:43:54Z"
+    },
+    {
+      "id": 8751,
+      "channel": "probe_status_api",
+      "target_url": "https://docode.cc/api/status",
+      "http_status": 200,
+      "latency_ms": 1888,
+      "is_success": true,
+      "final_redirect_url": "https://docode.cc/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":true},\\\"docs\\\":false,\\\"about\\\":false}\",\"SidebarModulesAdmin\":\"{\\\"chat\\\":{\\\"enabled\\\":true,\\\"playground\\\":false,\\\"chat\\\":false},\\\"console\\\":{\\\"enabled\\\":true,\\\"detail\\\":true,\\\"token\\\":true,\\\"log",
+      "station_id": 6,
+      "checked_at": "2026-12-23T13:43:55Z"
+    },
+    {
+      "id": 8752,
+      "channel": "probe_status_api",
+      "target_url": "https://anyrouter.top/api/status",
+      "http_status": 200,
+      "latency_ms": 908,
+      "is_success": true,
+      "final_redirect_url": "https://anyrouter.top/api/status",
+      "error_message": "",
+      "raw_excerpt": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003��(�ͱ�)N.�,(�+K,RH,J7�U77u5s3�t�4ss4735wvq40wsr20v1322pr6p2�t�tV��H+�K.����H�I֬\u0006\u0019�n�h���b���i]�������\u0018\u001d�Y]RT\t�O��-H,*N��+�p�0�044���7�0��@\u00137\u0004�\u001bij�jHK\u0002�\u001b��7H\u0005����74�\u0018d���fP\nX�\u0019�\u0006#��9�\rF\u0010q\u000bMm4�B�-х!�'�\u001bc�\f6>\t�\u0018\u0013�x�uf�F���m�fRQjb�ujNq�BJ�zAiq�z�FJ�zqFfZ�z����umrbIr�F�f5N\u0015��\u001a�\u0006�:\u0006\u0015�f\u0006Ii�:��X�D",
+      "station_id": 15,
+      "checked_at": "2026-12-23T13:43:55Z"
+    },
+    {
+      "id": 8753,
+      "channel": "probe_register",
+      "target_url": "https://api.fuka.win/sign-up?aff=Ajvn",
+      "http_status": 200,
+      "latency_ms": 312,
+      "is_success": true,
+      "final_redirect_url": "https://api.fuka.win/sign-up?aff=Ajvn",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n\n    <!-- Primary Meta Tags -->\n    <title>New API</title>\n    <meta name=\"title\" content=\"New",
+      "station_id": 26,
+      "checked_at": "2026-12-23T13:43:56Z"
+    },
+    {
+      "id": 8754,
+      "channel": "probe_register",
+      "target_url": "https://kktoken.cc/sign-up?aff=MzG9",
+      "http_status": 200,
+      "latency_ms": 345,
+      "is_success": true,
+      "final_redirect_url": "https://kktoken.cc/sign-up?aff=MzG9",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"google\" content=\"notranslate\" />\n\n    <!-- Primary Meta Tags -->\n    <title>Ne",
+      "station_id": 10,
+      "checked_at": "2026-12-23T13:43:56Z"
+    },
+    {
+      "id": 8755,
+      "channel": "probe_status_api",
+      "target_url": "https://api.fuka.win/api/status",
+      "http_status": 200,
+      "latency_ms": 315,
+      "is_success": true,
+      "final_redirect_url": "https://api.fuka.win/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":true},\\\"rankings\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":true},\\\"docs\\\":false,\\\"about\\\":true}\",\"SidebarModulesAdmin\":\"{\\\"chat\\\":{\\\"enabled\\\":true,\\\"playground\\\":true,\\\"chat\\\":true},\\\"console\\\":{\\\"e",
+      "station_id": 26,
+      "checked_at": "2026-12-23T13:43:57Z"
+    },
+    {
+      "id": 8756,
+      "channel": "probe_register",
+      "target_url": "https://monkeyapi.apimonkey.online/register?aff=eYCy",
+      "http_status": 200,
+      "latency_ms": 806,
+      "is_success": true,
+      "final_redirect_url": "https://monkeyapi.apimonkey.online/register?aff=eYCy",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"google\" content=\"notranslate\" />\n\n    <!-- Primary Meta Tags -->\n    <title>New API</title>\n    <meta name=\"title\" content=\"New API\" />\n",
+      "station_id": 28,
+      "checked_at": "2026-12-23T13:43:57Z"
+    },
+    {
+      "id": 8757,
+      "channel": "probe_status_api",
+      "target_url": "https://kktoken.cc/api/status",
+      "http_status": 200,
+      "latency_ms": 684,
+      "is_success": true,
+      "final_redirect_url": "https://kktoken.cc/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":false,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":true},\\\"rankings\\\":{\\\"enabled\\\":false,\\\"requireAuth\\\":false},\\\"docs\\\":false,\\\"about\\\":false}\",\"SidebarModulesAdmin\":\"{\\\"chat\\\":{\\\"enabled\\\":false,\\\"playground\\\":false,\\\"chat\\\":false},\\\"console",
+      "station_id": 10,
+      "checked_at": "2026-12-23T13:43:57Z"
+    },
+    {
+      "id": 8758,
+      "channel": "probe_register",
+      "target_url": "https://flushapi.fun/sign-up?aff=WBF3",
+      "http_status": 200,
+      "latency_ms": 618,
+      "is_success": true,
+      "final_redirect_url": "https://flushapi.fun/sign-up?aff=WBF3",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"google\" content=\"notranslate\" />\n\n    <!-- Primary Meta Tags -->\n    <title>FlushAPI</title>\n    <meta name=\"title\" content=\"FlushAPI\" /",
+      "station_id": 9,
+      "checked_at": "2026-12-23T13:43:58Z"
+    },
+    {
+      "id": 8759,
+      "channel": "probe_register",
+      "target_url": "https://api.cheapcodex.online/register?aff=U7SSQZSDB36S",
+      "http_status": 200,
+      "latency_ms": 390,
+      "is_success": true,
+      "final_redirect_url": "https://api.cheapcodex.online/register?aff=U7SSQZSDB36S",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" href=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjoAAAH+CAIAAAAauzOoAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAgAElEQVR4nMRd25bkqo6EWv3/f7yLebCRQqGQILP7rGHO7M6yMQgQuiPm7+/v2GWOOcZYYz2/11r76XwevmWNMfd/nz/HWHM9n4fKV",
+      "station_id": 16,
+      "checked_at": "2026-12-23T13:43:58Z"
+    },
+    {
+      "id": 8760,
+      "channel": "probe_register",
+      "target_url": "https://nofx.one/zh-CN/sign-in?ref=J369GHY4",
+      "http_status": 200,
+      "latency_ms": 524,
+      "is_success": true,
+      "final_redirect_url": "https://nofxone.com/zh-CN/sign-in?ref=J369GHY4",
+      "error_message": "",
+      "raw_excerpt": "<!DOCTYPE html><html lang=\"zh-CN\" class=\"__variable_geist_0fdagwn __variable_geist_mono_1001rt9\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/css/layout.Br_tr6qd.css\" data-rsc-css-href=\"/_next/static/css/",
+      "station_id": 17,
+      "checked_at": "2026-12-23T13:43:58Z"
+    },
+    {
+      "id": 8761,
+      "channel": "probe_status_api",
+      "target_url": "https://monkeyapi.apimonkey.online/api/status",
+      "http_status": 200,
+      "latency_ms": 894,
+      "is_success": true,
+      "final_redirect_url": "https://monkeyapi.apimonkey.online/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"items\\\":[{\\\"id\\\":\\\"home\\\",\\\"label\\\":\\\"Home\\\",\\\"labelKey\\\":\\\"Home\\\",\\\"href\\\":\\\"/\\\",\\\"enabled\\\":true,\\\"order\\\":0,\\\"kind\\\":\\\"builtin\\\",\\\"requireAuth\\\":false,\\\"external\\\":false},{\\\"id\\\":\\\"console\\\",\\\"label\\\":\\\"Console\\\",\\\"labelKey\\\":\\\"Console\\\",\\\"href\\\":\\\"/dashboard\\\",\\\"e",
+      "station_id": 28,
+      "checked_at": "2026-12-23T13:43:59Z"
+    },
+    {
+      "id": 8762,
+      "channel": "probe_status_api",
+      "target_url": "https://api.cheapcodex.online/v1/models",
+      "http_status": 401,
+      "latency_ms": 289,
+      "is_success": false,
+      "final_redirect_url": "https://api.cheapcodex.online/v1/models",
+      "error_message": "HTTP 401",
+      "raw_excerpt": "{\"code\":\"API_KEY_REQUIRED\",\"message\":\"API key is required in Authorization header (Bearer scheme), x-api-key header, or x-goog-api-key header\"}",
+      "station_id": 16,
+      "checked_at": "2026-12-23T13:43:59Z"
+    },
+    {
+      "id": 8763,
+      "channel": "probe_status_api",
+      "target_url": "https://flushapi.fun/api/status",
+      "http_status": 200,
+      "latency_ms": 783,
+      "is_success": true,
+      "final_redirect_url": "https://flushapi.fun/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"\",\"SidebarModulesAdmin\":\"\",\"announcements\":[],\"announcements_enabled\":true,\"api_info\":[],\"api_info_enabled\":true,\"chats\":[{\"Cherry Studio\":\"cherrystudio://providers/api-keys?v=1\\u0026data={cherryConfig}\"},{\"AionUI\":\"aionui://provider/add?v=1\\u0026data={aionuiConfig}\"},{\"",
+      "station_id": 9,
+      "checked_at": "2026-12-23T13:43:59Z"
+    },
+    {
+      "id": 8764,
+      "channel": "probe_register",
+      "target_url": "https://codex-relay.codes/register?aff=6jAq",
+      "http_status": 200,
+      "latency_ms": 730,
+      "is_success": true,
+      "final_redirect_url": "https://codex-relay.codes/register?aff=6jAq",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"ru\" data-theme=\"dark\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />\n    <meta name=\"color-scheme\" content=\"dark light\" />\n    <meta name=\"theme-color\" content=\"#131519\" />\n    <!-- Eno",
+      "station_id": 2,
+      "checked_at": "2026-12-23T13:43:59Z"
+    },
+    {
+      "id": 8765,
+      "channel": "probe_status_api",
+      "target_url": "https://nofx.one/sitemap.xml",
+      "http_status": 200,
+      "latency_ms": 416,
+      "is_success": true,
+      "final_redirect_url": "https://nofxone.com/sitemap.xml",
+      "error_message": "",
+      "raw_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://nofxone.com/zh-CN</loc>\n<lastmod>2026-12-23T13:43:59.363Z</lastmod>\n<changefreq>weekly</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://nofxone.com/en</loc>\n<lastmod>20",
+      "station_id": 17,
+      "checked_at": "2026-12-23T13:44:00Z"
+    },
+    {
+      "id": 8766,
+      "channel": "probe_register",
+      "target_url": "https://api.uu6.top/sign-up?aff=3sNT",
+      "http_status": 200,
+      "latency_ms": 265,
+      "is_success": true,
+      "final_redirect_url": "https://api.uu6.top/sign-up?aff=3sNT",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"google\" content=\"notranslate\" />\n\n    <!-- Primary Meta Tags -->\n    <title>New API</title>\n    <meta name=\"title\" content=\"New API\" />\n",
+      "station_id": 30,
+      "checked_at": "2026-12-23T13:44:00Z"
+    },
+    {
+      "id": 8767,
+      "channel": "probe_status_api",
+      "target_url": "https://codex-relay.codes",
+      "http_status": 200,
+      "latency_ms": 342,
+      "is_success": true,
+      "final_redirect_url": "https://codex-relay.codes",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"ru\" data-theme=\"dark\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />\n    <meta name=\"color-scheme\" content=\"dark light\" />\n    <meta name=\"theme-color\" content=\"#131519\" />\n    <!-- Eno",
+      "station_id": 2,
+      "checked_at": "2026-12-23T13:44:01Z"
+    },
+    {
+      "id": 8768,
+      "channel": "probe_status_api",
+      "target_url": "https://api.uu6.top/api/status",
+      "http_status": 200,
+      "latency_ms": 394,
+      "is_success": true,
+      "final_redirect_url": "https://api.uu6.top/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"channelStatus\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":false},\\\"rankings\\\":{\\\"enabled\\\":false,\\\"requireAuth\\\":false},\\\"docs\\\":true,\\\"about\\\":false}\",\"SidebarModulesAdmin\":\"{\\\"console\\\":{\\\"enabled\\\":true,\\\"media\\\":true},\\\"chat",
+      "station_id": 30,
+      "checked_at": "2026-12-23T13:44:01Z"
+    },
+    {
+      "id": 8769,
+      "channel": "probe_register",
+      "target_url": "https://free.hiyo.top/register?aff=G4N5JVJ3W7YJ",
+      "http_status": 200,
+      "latency_ms": 730,
+      "is_success": true,
+      "final_redirect_url": "https://free.hiyo.top/register?aff=G4N5JVJ3W7YJ",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh-HK\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Hiyo Free - Cod",
+      "station_id": 23,
+      "checked_at": "2026-12-23T13:44:02Z"
+    },
+    {
+      "id": 8770,
+      "channel": "probe_register",
+      "target_url": "https://api.jixiangai.xyz/register?aff=XimB",
+      "http_status": 200,
+      "latency_ms": 433,
+      "is_success": true,
+      "final_redirect_url": "https://api.jixiangai.xyz/register?aff=XimB",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"google\" content=\"notranslate\" />\n\n    <!-- Primary Meta Tags -->\n    <title>Ne",
+      "station_id": 25,
+      "checked_at": "2026-12-23T13:44:02Z"
+    },
+    {
+      "id": 8771,
+      "channel": "probe_status_api",
+      "target_url": "https://free.hiyo.top/api/status",
+      "http_status": 404,
+      "latency_ms": 338,
+      "is_success": false,
+      "final_redirect_url": "https://free.hiyo.top/api/status",
+      "error_message": "HTTP 404",
+      "raw_excerpt": "404 page not found",
+      "station_id": 23,
+      "checked_at": "2026-12-23T13:44:03Z"
+    },
+    {
+      "id": 8772,
+      "channel": "probe_status_api",
+      "target_url": "https://api.jixiangai.xyz/api/status",
+      "http_status": 200,
+      "latency_ms": 513,
+      "is_success": true,
+      "final_redirect_url": "https://api.jixiangai.xyz/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":false},\\\"docs\\\":true,\\\"about\\\":true}\",\"SidebarModulesAdmin\":\"{\\\"chat\\\":{\\\"enabled\\\":true,\\\"playground\\\":true,\\\"chat\\\":false},\\\"console\\\":{\\\"enabled\\\":true,\\\"detail\\\":true,\\\"token\\\":true,\\\"log\\\"",
+      "station_id": 25,
+      "checked_at": "2026-12-23T13:44:03Z"
+    },
+    {
+      "id": 8773,
+      "channel": "probe_register",
+      "target_url": "https://molyeye.com/register",
+      "http_status": 200,
+      "latency_ms": 513,
+      "is_success": true,
+      "final_redirect_url": "https://molyeye.com/register",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\r\n<html lang=\"zh-CN\">\r\n  <head>\r\n    <meta charset=\"UTF-8\" />\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\r\n    <meta name=\"google\" content=\"notranslate\" />\r\n\r\n    <!-- Primary Meta Tags -->\r\n    <title>MolyEye API · GPT 模型 API，比官方价省 70%</title>\r\n    <",
+      "station_id": 18,
+      "checked_at": "2026-12-23T13:44:03Z"
+    },
+    {
+      "id": 8774,
+      "channel": "probe_register",
+      "target_url": "https://aiapi-pro.com/register?utm_source=ai_coding_welfare",
+      "http_status": 200,
+      "latency_ms": 640,
+      "is_success": true,
+      "final_redirect_url": "https://aiapi-pro.com/register?utm_source=ai_coding_welfare",
+      "error_message": "",
+      "raw_excerpt": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Sign Up Free | NovAI</title>\n<meta name=\"description\" content=\"Create a free NovAI account and get $2.00 welcome credit. No credit card required.\">\n<meta name=",
+      "station_id": 19,
+      "checked_at": "2026-12-23T13:44:04Z"
+    },
+    {
+      "id": 8775,
+      "channel": "probe_register",
+      "target_url": "https://api.dshapi.icu/r/T8KiaeGU",
+      "http_status": 200,
+      "latency_ms": 756,
+      "is_success": true,
+      "final_redirect_url": "https://api.dshapi.icu/register?aff=MJYJ&reflink=T8KiaeGU",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" href=\"data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQAElEQVR4AexaCXxN1/Y+050y3CsTSQ0hMauhiKlBzMPTVAaEoKbGI6kEQULMgphe0OijCEKExNQSNbWK1itaoShtESQRmZObm9zh3HP+3779xT8xJBFT3qv7W9/d5+",
+      "station_id": 20,
+      "checked_at": "2026-12-23T13:44:04Z"
+    },
+    {
+      "id": 8776,
+      "channel": "probe_status_api",
+      "target_url": "https://molyeye.com/api/status",
+      "http_status": 200,
+      "latency_ms": 468,
+      "is_success": true,
+      "final_redirect_url": "https://molyeye.com/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":false},\\\"rankings\\\":{\\\"enabled\\\":false,\\\"requireAuth\\\":false},\\\"docs\\\":true,\\\"about\\\":true}\",\"SidebarModulesAdmin\":\"\",\"announcements\":[{\"content\":\"gpt-5.5 已下架，同价位请用 gpt-5.6-sol：单价完全相同，客户端里把模型名改",
+      "station_id": 18,
+      "checked_at": "2026-12-23T13:44:04Z"
+    },
+    {
+      "id": 8777,
+      "channel": "probe_register",
+      "target_url": "https://api.jiushi.xin/register?aff=y35X",
+      "http_status": 200,
+      "latency_ms": 3216,
+      "is_success": true,
+      "final_redirect_url": "https://api.jiushi.xin/register?aff=y35X",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <meta\n      name=\"description\"\n      lang=\"zh\"\n      conten",
+      "station_id": 29,
+      "checked_at": "2026-12-23T13:44:05Z"
+    },
+    {
+      "id": 8778,
+      "channel": "probe_status_api",
+      "target_url": "https://api.dshapi.icu",
+      "http_status": 200,
+      "latency_ms": 430,
+      "is_success": true,
+      "final_redirect_url": "https://api.dshapi.icu",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" href=\"data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQAElEQVR4AexaCXxN1/Y+050y3CsTSQ0hMauhiKlBzMPTVAaEoKbGI6kEQULMgphe0OijCEKExNQSNbWK1itaoShtESQRmZObm9zh3HP+3779xT8xJBFT3qv7W9/d5+",
+      "station_id": 20,
+      "checked_at": "2026-12-23T13:44:05Z"
+    },
+    {
+      "id": 8779,
+      "channel": "probe_status_api",
+      "target_url": "https://aiapi-pro.com",
+      "http_status": 200,
+      "latency_ms": 565,
+      "is_success": true,
+      "final_redirect_url": "https://aiapi-pro.com",
+      "error_message": "",
+      "raw_excerpt": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<!-- ROUTE_SENTINEL_V2 · PRERENDER_REMOVAL_V1 -->\n<script>\n(function(){\n  try{\n    var s=document.createElement('style');\n    s.id='routeSentinelStyle';\n    s.textContent='#app.app-loading{visibility:hidden!important}';\n    (document.head||document.documentEle",
+      "station_id": 19,
+      "checked_at": "2026-12-23T13:44:05Z"
+    },
+    {
+      "id": 8780,
+      "channel": "probe_register",
+      "target_url": "https://tierflow.cn/register?referral_code=JtDE1qbaHqhW",
+      "http_status": 200,
+      "latency_ms": 903,
+      "is_success": true,
+      "final_redirect_url": "https://tierflow.cn/register?referral_code=JtDE1qbaHqhW",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\" dir=\"ltr\">\n  <head><script>window.__ENV_CONFIG__={\"layout\":\"vertical\",\"theme\":\"default\"};</script>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/icon.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n ",
+      "station_id": 21,
+      "checked_at": "2026-12-23T13:44:06Z"
+    },
+    {
+      "id": 8781,
+      "channel": "probe_status_api",
+      "target_url": "https://api.jiushi.xin/api/status",
+      "http_status": 200,
+      "latency_ms": 410,
+      "is_success": true,
+      "final_redirect_url": "https://api.jiushi.xin/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":false},\\\"docs\\\":false,\\\"about\\\":false}\",\"SidebarModulesAdmin\":\"{\\\"admin\\\":{\\\"channel\\\":true,\\\"deployment\\\":false,\\\"enabled\\\":true,\\\"models\\\":true,\\\"quick_refund\\\":true,\\\"redemption\\\":true,\\\"ris",
+      "station_id": 29,
+      "checked_at": "2026-12-23T13:44:06Z"
+    },
+    {
+      "id": 8782,
+      "channel": "probe_register",
+      "target_url": "https://api.hcnsec.cn/sign-up?aff=b1KI",
+      "http_status": 200,
+      "latency_ms": 1820,
+      "is_success": true,
+      "final_redirect_url": "https://api.hcnsec.cn/sign-up?aff=b1KI",
+      "error_message": "",
+      "raw_excerpt": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta name=\"google\" content=\"notranslate\" />\n\n    <!-- Primary Meta Tags -->\n    <title>免费GLM·DeepSeek·Qwen·Kimi·Step API接口 - 新疆幻城网安公益大模型安全网关</title",
+      "station_id": 24,
+      "checked_at": "2026-12-23T13:44:07Z"
+    },
+    {
+      "id": 8783,
+      "channel": "probe_register",
+      "target_url": "https://onomeo.com/zh/login",
+      "http_status": 404,
+      "latency_ms": 307,
+      "is_success": false,
+      "final_redirect_url": "https://onomeo.com/zh/login",
+      "error_message": "HTTP 404",
+      "raw_excerpt": "<!doctype html><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta charset=utf-8><title>404 Not Found</title><style media=screen>\n      :root {\n        --bg: hsl(250, 24%, 9%);\n        --fg: hsl(0, 0%, 100%);\n        --pink: hsl(270, 60%, 52%);\n        --pink-600: hsl(270, 70%, 65",
+      "station_id": 22,
+      "checked_at": "2026-12-23T13:44:07Z"
+    },
+    {
+      "id": 8784,
+      "channel": "probe_status_api",
+      "target_url": "https://tierflow.cn",
+      "http_status": 404,
+      "latency_ms": 994,
+      "is_success": false,
+      "final_redirect_url": "https://tierflow.cn",
+      "error_message": "HTTP 404",
+      "raw_excerpt": "Not Found",
+      "station_id": 21,
+      "checked_at": "2026-12-23T13:44:07Z"
+    },
+    {
+      "id": 8785,
+      "channel": "probe_status_api",
+      "target_url": "https://onomeo.com/api/status",
+      "http_status": 404,
+      "latency_ms": 328,
+      "is_success": false,
+      "final_redirect_url": "https://onomeo.com/api/status",
+      "error_message": "HTTP 404",
+      "raw_excerpt": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"2fg2spzHRRGpXiOlY53eZw\"}",
+      "station_id": 22,
+      "checked_at": "2026-12-23T13:44:08Z"
+    },
+    {
+      "id": 8786,
+      "channel": "probe_status_api",
+      "target_url": "https://api.hcnsec.cn/api/status",
+      "http_status": 200,
+      "latency_ms": 1767,
+      "is_success": true,
+      "final_redirect_url": "https://api.hcnsec.cn/api/status",
+      "error_message": "",
+      "raw_excerpt": "{\"data\":{\"HeaderNavModules\":\"{\\\"home\\\":true,\\\"console\\\":true,\\\"pricing\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":true},\\\"rankings\\\":{\\\"enabled\\\":true,\\\"requireAuth\\\":true},\\\"docs\\\":true,\\\"about\\\":true}\",\"SidebarModulesAdmin\":\"{\\\"chat\\\":{\\\"enabled\\\":true,\\\"playground\\\":true,\\\"chat\\\":true},\\\"console\\\":{\\\"en",
+      "station_id": 24,
+      "checked_at": "2026-12-23T13:44:09Z"
+    },
+    {
+      "id": 8787,
+      "channel": "probe_register",
+      "target_url": "https://api.justwoker.icu/register?aff=8lTQ",
+      "http_status": 0,
+      "latency_ms": 0,
+      "is_success": false,
+      "final_redirect_url": "https://api.justwoker.icu/register?aff=8lTQ",
+      "error_message": "TimeoutError: The read operation timed out",
+      "raw_excerpt": "",
+      "station_id": 7,
+      "checked_at": "2026-12-23T13:44:17Z"
+    },
+    {
+      "id": 8788,
+      "channel": "probe_status_api",
+      "target_url": "https://api.justwoker.icu/api/status",
+      "http_status": 0,
+      "latency_ms": 0,
+      "is_success": false,
+      "final_redirect_url": "https://api.justwoker.icu/api/status",
+      "error_message": "TimeoutError: The read operation timed out",
+      "raw_excerpt": "",
+      "station_id": 7,
+      "checked_at": "2026-12-23T13:44:27Z"
     }
   ],
   "selection_notes": [
@@ -118471,5 +119095,5 @@
       "register_url": "https://api.jixiangai.xyz/register?aff=XimB"
     }
   ],
-  "last_probe_at": "2026-12-23T05:58:11Z"
+  "last_probe_at": "2026-12-23T13:44:27Z"
 }
